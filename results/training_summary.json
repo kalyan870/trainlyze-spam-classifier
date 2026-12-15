@@ -1,0 +1,20 @@
+{
+  "random_state": 42,
+  "splitter": "StratifiedGroupKFold(n_splits=5, shuffle=True)",
+  "group_key": "whitespace-normalized message text",
+  "train_rows": 4459,
+  "test_rows": 1115,
+  "train_label_counts": {
+    "ham": 3862,
+    "spam": 597
+  },
+  "test_label_counts": {
+    "ham": 965,
+    "spam": 150
+  },
+  "unique_message_overlap": 0,
+  "cv_precision_mean": 0.9814397936873114,
+  "cv_recall_mean": 0.6749719887955182,
+  "cv_f1_mean": 0.799002154183453,
+  "model_path": "models\\spam_tfidf_logreg.joblib"
+}
