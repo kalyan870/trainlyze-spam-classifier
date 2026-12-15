@@ -81,5 +81,5 @@ requirements.txt           Runtime dependencies
 - [x] Interactive raw-message classifier
 - [x] Duplicate-aware evaluation, metrics, and confusion matrix
 - [x] Executed Jupyter notebooks, dataset sample, evaluation charts, saved model, README, and requirements
-- [ ] Create/push this separate project to a public GitHub repository
+- [x] Create/push this project to the public repository: https://github.com/kalyan870/trainlyze-spam-classifier
 - [ ] Submit its URL through the official Trainlyze Week 1 Google Form
