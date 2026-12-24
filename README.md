@@ -2,6 +2,18 @@
 
 An educational ham/spam text classifier built with Python, Pandas, and Scikit-learn. It uses the SMS Spam Collection, the assignment-required `TfidfVectorizer(min_df=1, stop_words="english")`, and Logistic Regression. Predictions can be wrong; a ham prediction does not guarantee that a message is safe.
 
+## Visual results
+
+These figures are the saved outputs from the grouped holdout evaluation.
+
+### Confusion matrix
+
+![Spam classifier confusion matrix](results/confusion_matrix.png)
+
+### Precision–recall curve
+
+![Spam classifier precision-recall curve](results/precision_recall_curve.png)
+
 ## Trainlyze requirements
 
 Project 2 on page 4 of the Task 1 PDF calls for label encoding (ham 0, spam 1), TF-IDF with the specified parameters, Logistic Regression, and an interactive classifier for user-entered strings. Page 5 calls for an executed notebook, Accuracy, Confusion Matrix, Precision, Recall, `requirements.txt`, evaluation charts, model weights, a descriptive README, and a public GitHub repository.
