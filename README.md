@@ -2,6 +2,18 @@
 
 An educational ham/spam text classifier built with Python, Pandas, and Scikit-learn. It uses the SMS Spam Collection, the assignment-required `TfidfVectorizer(min_df=1, stop_words="english")`, and Logistic Regression. Predictions can be wrong; a ham prediction does not guarantee that a message is safe.
 
+## Model workflow
+
+```mermaid
+flowchart LR
+  D[SMS Spam Collection] --> V[Label cleanup and duplicate grouping]
+  V --> S[Group-aware train/test split]
+  S --> T[TF-IDF text features]
+  T --> M[Logistic Regression]
+  M --> E[Confusion matrix, precision, recall, F1, and PR curve]
+  M --> P[Interactive message prediction]
+```
+
 ## Visual results
 
 These figures are the saved outputs from the grouped holdout evaluation.
