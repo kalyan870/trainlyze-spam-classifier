@@ -1,5 +1,13 @@
 # Trainlyze Project 2: Spam Email & SMS Classifier
 
+<!-- live-demo:start -->
+[![Project Source](https://img.shields.io/badge/PROJECT_SOURCE-Open_Repository-087F6D?style=for-the-badge)](https://github.com/kalyan870/trainlyze-spam-classifier)
+
+**Live demo** — No public deployment link is currently documented. See the project instructions below for local usage.
+
+<!-- live-demo:end -->
+
+
 An educational ham/spam text classifier built with Python, Pandas, and Scikit-learn. It uses the SMS Spam Collection, the assignment-required `TfidfVectorizer(min_df=1, stop_words="english")`, and Logistic Regression. Predictions can be wrong; a ham prediction does not guarantee that a message is safe.
 
 ## Model workflow
