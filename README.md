@@ -1,9 +1,12 @@
 # Trainlyze Project 2: Spam Email & SMS Classifier
 
 <!-- live-demo:start -->
-[![Project Source](https://img.shields.io/badge/PROJECT_SOURCE-Open_Repository-087F6D?style=for-the-badge)](https://github.com/kalyan870/trainlyze-spam-classifier)
 
-**Live demo** — No public deployment link is currently documented. See the project instructions below for local usage.
+[![COLAB_NOTEBOOK](https://img.shields.io/badge/COLAB_NOTEBOOK-OPEN-087F6D?style=flat-square)](https://colab.research.google.com/github/kalyan870/trainlyze-spam-classifier/blob/main/notebooks/spam_classifier.ipynb)
+
+**Open notebook in Colab** — [Open link →](https://colab.research.google.com/github/kalyan870/trainlyze-spam-classifier/blob/main/notebooks/spam_classifier.ipynb)
+
+For a full run, use the repository's setup instructions and dataset files.
 
 <!-- live-demo:end -->
 
